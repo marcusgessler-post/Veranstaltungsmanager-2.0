@@ -1,0 +1,6 @@
+{
+  "name": "ProGast Event Manager",
+  "description": "Premium multi-location gastronomy event management, booking timeline sheet, invoicing log, staff planning system, and analytical dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
